@@ -23,7 +23,7 @@ Buka http://localhost:8000. Tambahkan `?demo` di URL untuk melihat pergantian ta
 ## Perilaku
 - Waktu mengikuti zona waktu perangkat pengunjung (WIB, WITA, WIT, dll.).
 - Kembang api mulai pukul 23:59:59, lalu pesta besar 90 detik saat pergantian tahun, lalu countdown langsung ke tahun berikutnya.
-- Judul mengucapkan tahun baru tersebut sepanjang Januari, mulai Februari menyambut tahun berikutnya.
+- Tulisan "Selamat Tahun Baru" hanya tampil sepanjang Januari; di luar itu yang tampil hanya countdown.
 - Berlaku terus setiap tahun tanpa perlu diubah.
 
 ## Struktur

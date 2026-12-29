@@ -93,6 +93,8 @@ impl App {
             let list = body.class_list();
             let _ = list.toggle_with_force("finale", self.finale > 0.0);
             let _ = list.toggle_with_force("last-ten", second <= 10);
+            // Ucapan tahun baru hanya tampil sepanjang Januari.
+            let _ = list.toggle_with_force("celebrate", now.get_month() == 0);
         }
     }
 
